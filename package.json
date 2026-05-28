@@ -1,0 +1,10 @@
+{
+  "name": "@pakakas/token-counter",
+  "version": "1.0.0",
+  "description": "Calculate token counts for provided text",
+  "main": "token-counter.ts",
+  "bin": {
+    "token-counter": "token-counter.ts"
+  },
+  "license": "ISC"
+}
